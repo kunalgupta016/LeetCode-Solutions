@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3853-merge-close-characters](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3853-merge-close-characters/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -443,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3643-flip-square-submatrix-vertically](https://github.com/kunalgupta016/LeetCode-Solutions/tree/master/3643-flip-square-submatrix-vertically) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
