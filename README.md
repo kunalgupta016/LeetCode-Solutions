@@ -1269,6 +1269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/0133-clone-graph/) | Medium |
 | [0207-course-schedule](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2685-count-the-number-of-complete-components](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kunalgupta016/LeetCode-Solutions/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## Game Theory
